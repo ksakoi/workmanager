@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/sako/.nvm/versions/**)",
+      "Bash(command -v volta nvm fnm)",
+      "Read(//Users/sako/**)",
+      "Bash(/usr/local/bin/brew install *)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}
